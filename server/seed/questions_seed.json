@@ -1,0 +1,1260 @@
+[
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "What sound does a dog make?",
+      "hi": "Kutta kya awaz nikalta hai?"
+    },
+    "options": [
+      "Woof",
+      "Meow",
+      "Oink",
+      "Moo"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which animal is known as the 'King of the Jungle'?",
+      "hi": "Kis jaanwar ko 'Jungle ka Raja' kehte hain?"
+    },
+    "options": [
+      "Lion",
+      "Tiger",
+      "Elephant",
+      "Giraffe"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "What animal hops and carries its baby in a pouch?",
+      "hi": "Kaun sa jaanwar koodta hai aur apne bacche ko thaile mein rakhta hai?"
+    },
+    "options": [
+      "Kangaroo",
+      "Rabbit",
+      "Frog",
+      "Deer"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "What does a cow give us?",
+      "hi": "Gaay (Cow) hamein kya deti hai?"
+    },
+    "options": [
+      "Milk",
+      "Eggs",
+      "Wool",
+      "Honey"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which animal says 'Meow'?",
+      "hi": "Kaun sa jaanwar 'Meow' bolta hai?"
+    },
+    "options": [
+      "Cat",
+      "Bird",
+      "Dog",
+      "Pig"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which is the tallest animal in the world?",
+      "hi": "Duniya ka sabse lamba jaanwar kaun sa hai?"
+    },
+    "options": [
+      "Giraffe",
+      "Elephant",
+      "Horse",
+      "Lion"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the baby of a cat called?",
+      "hi": "Billi ke bacche ko kya kehte hain?"
+    },
+    "options": [
+      "Kitten",
+      "Puppy",
+      "Calf",
+      "Cub"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "animals",
+    "difficulty": "easy",
+    "question": {
+      "en": "Where does a fish live?",
+      "hi": "Machhli kahan rehti hai?"
+    },
+    "options": [
+      "Water",
+      "Nest",
+      "Den",
+      "Stable"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "What color is the sun?",
+      "hi": "Sooraj ka rang kya hai?"
+    },
+    "options": [
+      "Yellow",
+      "Blue",
+      "Green",
+      "Red"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "How many colors are in a rainbow?",
+      "hi": "Indradhanush mein kitne rang hote hain?"
+    },
+    "options": [
+      "7",
+      "5",
+      "10",
+      "3"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "What do you use to write on a blackboard?",
+      "hi": "Aap blackboard par likhne ke liye kya istemal karte hain?"
+    },
+    "options": [
+      "Chalk",
+      "Pen",
+      "Crayon",
+      "Marker"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "What color is an apple?",
+      "hi": "Seb (Apple) ka rang kya hota hai?"
+    },
+    "options": [
+      "Red",
+      "Blue",
+      "Purple",
+      "Black"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "What do we use to see?",
+      "hi": "Hum dekhne ke liye kya istemal karte hain?"
+    },
+    "options": [
+      "Eyes",
+      "Nose",
+      "Ears",
+      "Hands"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the shape of a ball?",
+      "hi": "Ball ka aakaar (shape) kaisa hota hai?"
+    },
+    "options": [
+      "Round",
+      "Square",
+      "Triangle",
+      "Rectangle"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which is our National Flower?",
+      "hi": "Hamara rashtriya phool (National Flower) kaun sa hai?"
+    },
+    "options": [
+      "Lotus",
+      "Rose",
+      "Sunflower",
+      "Lily"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "kids",
+    "category": "gk_kids",
+    "difficulty": "easy",
+    "question": {
+      "en": "What do birds use to fly?",
+      "hi": "Chidiya udne ke liye kya istemal karti hain?"
+    },
+    "options": [
+      "Wings",
+      "Hands",
+      "Legs",
+      "Fins"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "easy",
+    "question": {
+      "en": "What does HTML stand for?",
+      "hi": "HTML ka poorn roop (full form) kya hai?"
+    },
+    "options": [
+      "HyperText Markup Language",
+      "HotMail",
+      "HomeTool Markup Language",
+      "Hyperlinks Text Markup"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which tag creates a link?",
+      "hi": "Link banane ke liye kaun sa tag istemal hota hai?"
+    },
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "easy",
+    "question": {
+      "en": "Correct element for largest heading?",
+      "hi": "Sabse badi heading ke liye sahi element kaun sa hai?"
+    },
+    "options": [
+      "<h1>",
+      "<head>",
+      "<heading>",
+      "<h6>"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which tag is used for a paragraph?",
+      "hi": "Paragraph ke liye kaun sa tag istemal hota hai?"
+    },
+    "options": [
+      "<p>",
+      "<para>",
+      "<text>",
+      "<pg>"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which tag is used to display an image?",
+      "hi": "Image dikhane ke liye kaun sa tag istemal hota hai?"
+    },
+    "options": [
+      "<img>",
+      "<pic>",
+      "<image>",
+      "<src>"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "medium",
+    "question": {
+      "en": "What does the 'href' attribute specify?",
+      "hi": "'href' attribute kya batata hai?"
+    },
+    "options": [
+      "The URL of the link",
+      "The heading text",
+      "The image source",
+      "The paragraph style"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which tag is used to create an unordered list (bullets)?",
+      "hi": "Unordered list (bullets wali list) banane ke liye kaun sa tag hai?"
+    },
+    "options": [
+      "<ul>",
+      "<ol>",
+      "<list>",
+      "<li>"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "html",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the correct HTML element for inserting a line break?",
+      "hi": "Line break daalne ke liye sahi HTML element kya hai?"
+    },
+    "options": [
+      "<br>",
+      "<break>",
+      "<lb>",
+      "<line>"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "easy",
+    "question": {
+      "en": "What does CSS stand for?",
+      "hi": "CSS ka poorn roop (full form) kya hai?"
+    },
+    "options": [
+      "Cascading Style Sheets",
+      "Computer Style Sheets",
+      "Colorful Style Sheets",
+      "Creative Style System"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "medium",
+    "question": {
+      "en": "How to center a block element horizontally?",
+      "hi": "Ek block element ko horizontally center kaise karein?"
+    },
+    "options": [
+      "margin: 0 auto;",
+      "text-align:center;",
+      "display:block;",
+      "align:center;"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which property changes text color?",
+      "hi": "Kaun si property text ka rang badalti hai?"
+    },
+    "options": [
+      "color",
+      "font-color",
+      "text-color",
+      "foreground"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which property changes the background color?",
+      "hi": "Kaun si property background ka rang badalti hai?"
+    },
+    "options": [
+      "background-color",
+      "color",
+      "bgcolor",
+      "bg-color"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which property is used to change the font size?",
+      "hi": "Font size badalne ke liye kaun si property istemal hoti hai?"
+    },
+    "options": [
+      "font-size",
+      "text-size",
+      "font-style",
+      "text-style"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "medium",
+    "question": {
+      "en": "How do you add space inside an element's border?",
+      "hi": "Aap element ke border ke andar space kaise jodte hain?"
+    },
+    "options": [
+      "padding",
+      "margin",
+      "spacing",
+      "border-space"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "medium",
+    "question": {
+      "en": "How do you add space outside an element's border?",
+      "hi": "Aap element ke border ke bahar space kaise jodte hain?"
+    },
+    "options": [
+      "margin",
+      "padding",
+      "spacing",
+      "outer-space"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "css",
+    "difficulty": "easy",
+    "question": {
+      "en": "How do you select an element with id 'header'?",
+      "hi": "Aap 'header' id wale element ko kaise select karte hain?"
+    },
+    "options": [
+      "#header",
+      ".header",
+      "header",
+      "*header"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "js",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which is a JavaScript data type?",
+      "hi": "Inmein se kaun sa JavaScript data type hai?"
+    },
+    "options": [
+      "Undefined",
+      "Float64",
+      "Char",
+      "Byte"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "js",
+    "difficulty": "easy",
+    "question": {
+      "en": "How do you create a function in JS?",
+      "hi": "Aap JS mein function kaise banate hain?"
+    },
+    "options": [
+      "function myFunc() {}",
+      "def myFunc():",
+      "func myFunc() {}",
+      "create function"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "js",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which symbol is used for comments (single-line)?",
+      "hi": "Single-line comment ke liye kaun sa symbol istemal hota hai?"
+    },
+    "options": [
+      "//",
+      "#",
+      "/*",
+      "--"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "js",
+    "difficulty": "easy",
+    "question": {
+      "en": "How do you declare a variable that can be changed?",
+      "hi": "Aap ek variable kaise declare karte hain jise badla ja sakta hai?"
+    },
+    "options": [
+      "let",
+      "const",
+      "var",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "js",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which operator is used for strict equality (value and type)?",
+      "hi": "Strict equality (value aur type dono) ke liye kaun sa operator hai?"
+    },
+    "options": [
+      "===",
+      "==",
+      "=",
+      "!="
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "js",
+    "difficulty": "easy",
+    "question": {
+      "en": "How do you write an 'if' statement?",
+      "hi": "Aap 'if' statement kaise likhte hain?"
+    },
+    "options": [
+      "if (i == 5)",
+      "if i = 5",
+      "if i == 5 then",
+      "if i = 5 then"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "js",
+    "difficulty": "medium",
+    "question": {
+      "en": "How do you get an element from HTML by its id?",
+      "hi": "Aap HTML se id ke zariye element kaise prapt karte hain?"
+    },
+    "options": [
+      "document.getElementById()",
+      "document.querySelector()",
+      "document.getElement()",
+      "document.findId()"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "python",
+    "difficulty": "easy",
+    "question": {
+      "en": "Creator of Python?",
+      "hi": "Python ka nirmaata kaun hai?"
+    },
+    "options": [
+      "Guido van Rossum",
+      "James Gosling",
+      "Dennis Ritchie",
+      "Bjarne Stroustrup"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "python",
+    "difficulty": "easy",
+    "question": {
+      "en": "File extension for Python files?",
+      "hi": "Python files ka file extension kya hai?"
+    },
+    "options": [
+      ".py",
+      ".pt",
+      ".pyt",
+      ".python"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "python",
+    "difficulty": "medium",
+    "question": {
+      "en": "List in Python is?",
+      "hi": "Python mein List kya hai?"
+    },
+    "options": [
+      "Mutable",
+      "Immutable",
+      "Constant",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "python",
+    "difficulty": "medium",
+    "question": {
+      "en": "Tuple in Python is?",
+      "hi": "Python mein Tuple kya hai?"
+    },
+    "options": [
+      "Immutable",
+      "Mutable",
+      "Dynamic",
+      "None"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "python",
+    "difficulty": "easy",
+    "question": {
+      "en": "How do you print 'Hello' in Python?",
+      "hi": "Aap Python mein 'Hello' kaise print karte hain?"
+    },
+    "options": [
+      "print('Hello')",
+      "echo 'Hello'",
+      "console.log('Hello')",
+      "printf('Hello')"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "python",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which symbol is used for comments in Python?",
+      "hi": "Python mein comments ke liye kaun sa symbol istemal hota hai?"
+    },
+    "options": [
+      "#",
+      "//",
+      "/*",
+      "--"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "python",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which keyword is used to create a function in Python?",
+      "hi": "Python mein function banane ke liye kaun sa keyword istemal hota hai?"
+    },
+    "options": [
+      "def",
+      "function",
+      "fun",
+      "create"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "gk_student",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the capital of India?",
+      "hi": "Bharat ki rajdhani kya hai?"
+    },
+    "options": [
+      "New Delhi",
+      "Mumbai",
+      "Kolkata",
+      "Chennai"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "gk_student",
+    "difficulty": "medium",
+    "question": {
+      "en": "Who wrote Mahabharata?",
+      "hi": "Mahabharata kisne likhi?"
+    },
+    "options": [
+      "Vyasa",
+      "Valmiki",
+      "Tulsidas",
+      "Kabir"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "gk_student",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which planet is known as the 'Red Planet'?",
+      "hi": "Kis grah ko 'Lal Grah' ke naam se jana jata hai?"
+    },
+    "options": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Saturn"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "gk_student",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is H2O also known as?",
+      "hi": "H2O ko aur kis naam se jana jata hai?"
+    },
+    "options": [
+      "Water",
+      "Oxygen",
+      "Salt",
+      "Sugar"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "gk_student",
+    "difficulty": "medium",
+    "question": {
+      "en": "Who discovered gravity?",
+      "hi": "Gravity (gurutvaakarshan) ki khoj kisne ki?"
+    },
+    "options": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Galileo Galilei",
+      "Thomas Edison"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "gk_student",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the longest river in India?",
+      "hi": "Bharat ki sabse lambi nadi kaun si hai?"
+    },
+    "options": [
+      "Ganga",
+      "Yamuna",
+      "Brahmaputra",
+      "Godavari"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "student",
+    "category": "gk_student",
+    "difficulty": "easy",
+    "question": {
+      "en": "Which is the largest continent?",
+      "hi": "Sabse bada mahadweep (continent) kaun sa hai?"
+    },
+    "options": [
+      "Asia",
+      "Africa",
+      "North America",
+      "Europe"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "world_gk",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which country is the largest by area?",
+      "hi": "Kshetrafal (area) ke hisab se sabse bada desh kaun sa hai?"
+    },
+    "options": [
+      "Russia",
+      "China",
+      "USA",
+      "Canada"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "world_gk",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the longest river in the world?",
+      "hi": "Duniya ki sabse lambi nadi kaun si hai?"
+    },
+    "options": [
+      "Nile",
+      "Amazon",
+      "Yangtze",
+      "Mississippi"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "world_gk",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the currency of Japan?",
+      "hi": "Japan ki mudra (currency) kya hai?"
+    },
+    "options": [
+      "Yen",
+      "Won",
+      "Yuan",
+      "Dollar"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "world_gk",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the highest mountain in the world?",
+      "hi": "Duniya ka sabse ooncha parvat kaun sa hai?"
+    },
+    "options": [
+      "Mount Everest",
+      "K2",
+      "Kangchenjunga",
+      "Makalu"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "world_gk",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which country is known as the 'Land of the Rising Sun'?",
+      "hi": "Kis desh ko 'Ugte Sooraj ki Bhoomi' kaha jata hai?"
+    },
+    "options": [
+      "Japan",
+      "China",
+      "Australia",
+      "New Zealand"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "world_gk",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is the largest ocean in the world?",
+      "hi": "Duniya ka sabse bada mahasagar (ocean) kaun sa hai?"
+    },
+    "options": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "world_gk",
+    "difficulty": "easy",
+    "question": {
+      "en": "In which city is the Eiffel Tower located?",
+      "hi": "Eiffel Tower kis shehar mein sthit hai?"
+    },
+    "options": [
+      "Paris",
+      "London",
+      "Rome",
+      "Berlin"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "kheti_kisani",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of these is a 'Rabi' crop (winter crop)?",
+      "hi": "Inmein se kaun si 'Rabi' fasal (sardi ki fasal) hai?"
+    },
+    "options": [
+      "Wheat (Gehu)",
+      "Rice (Chawal)",
+      "Maize (Makka)",
+      "Sugarcane (Ganna)"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "kheti_kisani",
+    "difficulty": "medium",
+    "question": {
+      "en": "What does 'MSP' stand for in farming?",
+      "hi": "Kheti mein 'MSP' ka kya matlab hai?"
+    },
+    "options": [
+      "Minimum Support Price",
+      "Maximum Sale Price",
+      "Main Supply Product",
+      "Market Sale Point"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "kheti_kisani",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which soil is best for growing cotton?",
+      "hi": "Kapas (cotton) ugane ke liye kaun si mitti sabse acchi hai?"
+    },
+    "options": [
+      "Black Soil (Kaali Mitti)",
+      "Red Soil (Laal Mitti)",
+      "Sandy Soil (Retili Mitti)",
+      "Alluvial Soil (Jalodh Mitti)"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "kheti_kisani",
+    "difficulty": "medium",
+    "question": {
+      "en": "Which of these is a 'Kharif' crop (monsoon crop)?",
+      "hi": "Inmein se kaun si 'Kharif' fasal (monsoon ki fasal) hai?"
+    },
+    "options": [
+      "Rice (Chawal)",
+      "Wheat (Gehu)",
+      "Mustard (Sarso)",
+      "Barley (Jau)"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "kheti_kisani",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is 'organic farming'?",
+      "hi": "'Jaivik kheti' (organic farming) kya hai?"
+    },
+    "options": [
+      "Farming without chemical fertilizers/pesticides",
+      "Farming with machines",
+      "Farming only fruits",
+      "Farming near cities"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "kheti_kisani",
+    "difficulty": "hard",
+    "question": {
+      "en": "Which state is the largest producer of wheat in India?",
+      "hi": "Bharat mein gehu ka sabse bada utpaadak (producer) rajya kaun sa hai?"
+    },
+    "options": [
+      "Uttar Pradesh",
+      "Punjab",
+      "Haryana",
+      "Madhya Pradesh"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "kheti_kisani",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is crop rotation?",
+      "hi": "Fasal chakra (crop rotation) kya hai?"
+    },
+    "options": [
+      "Growing different crops in succession",
+      "Watering crops",
+      "Harvesting crops",
+      "Storing crops"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "finance",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is the main function of the RBI?",
+      "hi": "RBI ka mukhya kaarya kya hai?"
+    },
+    "options": [
+      "Regulating banks & money supply",
+      "Stock market regulation",
+      "Issuing PAN cards",
+      "Collecting taxes"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "finance",
+    "difficulty": "easy",
+    "question": {
+      "en": "What does 'IPO' stand for?",
+      "hi": "IPO ka poorn roop (full form) kya hai?"
+    },
+    "options": [
+      "Initial Public Offering",
+      "Internal Profit Object",
+      "Important Policy Order",
+      "Interest Paid On"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "finance",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is a 'Mutual Fund'?",
+      "hi": "'Mutual Fund' kya hai?"
+    },
+    "options": [
+      "A pool of money from many investors",
+      "A bank account",
+      "A type of loan",
+      "A government bond"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "finance",
+    "difficulty": "easy",
+    "question": {
+      "en": "What does 'PAN' stand for in finance?",
+      "hi": "Vitt (finance) mein 'PAN' ka kya matlab hai?"
+    },
+    "options": [
+      "Permanent Account Number",
+      "Personal Account Number",
+      "Payment Approval Network",
+      "Primary Access Node"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "finance",
+    "difficulty": "medium",
+    "question": {
+      "en": "Where are stocks (shares) traded in India?",
+      "hi": "Bharat mein stocks (shares) ka vyaapar kahan hota hai?"
+    },
+    "options": [
+      "Stock Exchange (e.g., BSE, NSE)",
+      "Banks",
+      "Post Office",
+      "RBI"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "finance",
+    "difficulty": "medium",
+    "question": {
+      "en": "What is 'inflation'?",
+      "hi": "'Mudra-sfiti' (inflation) kya hai?"
+    },
+    "options": [
+      "The rate at which prices rise",
+      "The rate of interest",
+      "The stock market index",
+      "The tax rate"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  },
+  {
+    "profile": "adult",
+    "category": "finance",
+    "difficulty": "easy",
+    "question": {
+      "en": "What is 'GST'?",
+      "hi": "'GST' kya hai?"
+    },
+    "options": [
+      "A type of indirect tax (Goods and Services Tax)",
+      "A type of income tax",
+      "A bank",
+      "A stock symbol"
+    ],
+    "correctAnswer": 0,
+    "explanation": ""
+  }
+]
